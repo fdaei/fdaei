@@ -1,78 +1,71 @@
 <div align="center">
 
-# Hi, I'm Firoozeh 👋
+# Firoozeh Daeizadeh
 
-### Backend Developer · Go · Laravel · Reliable APIs & Web Services
+### Backend Developer · Go & TypeScript · Distributed Systems
 
-I build maintainable backend systems, production-ready APIs, and full-stack products with a focus on clean architecture, observability, and developer experience.
+I build maintainable backend services and full-stack products with an emphasis on clear architecture, reliable APIs, observability, and practical developer experience.
 
 [![GitHub](https://img.shields.io/badge/GitHub-fdaei-181717?style=for-the-badge&logo=github)](https://github.com/fdaei)
+[![Repositories](https://img.shields.io/badge/Explore-Projects-0969DA?style=for-the-badge&logo=github)](https://github.com/fdaei?tab=repositories)
 
 </div>
 
-## About me
+## What I build
 
-- Backend developer working primarily with **Go** and **Laravel/PHP**
-- Experienced with REST APIs, authentication, PostgreSQL, Redis, Docker, and service-oriented architecture
-- Comfortable building full-stack applications with Vue, Next.js, NestJS, and TypeScript
-- Interested in testing, performance, observability, and practical software architecture
-- I value readable code, useful documentation, and systems that are easy to run and maintain
+- Backend services in **Go**, **TypeScript/NestJS**, and **Laravel/PHP**
+- REST APIs, authentication flows, and service-oriented systems
+- Data-backed applications with PostgreSQL, MySQL, MongoDB, and Redis
+- Reproducible development environments with Docker
+- Observable services with OpenTelemetry, Prometheus, metrics, and profiling
+- Documented systems that are straightforward to run, test, and maintain
 
-## Tech stack
+## Core stack
 
-**Backend**
+**Languages & frameworks**
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=gin&logoColor=white)
 
-**Frontend**
+**Architecture & APIs**
 
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+`Clean Architecture` · `Layered Architecture` · `REST` · `OpenAPI` · `Authentication` · `Cache-aside`
 
 **Data & infrastructure**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 
-## Featured projects
+## Selected projects
 
-### [Task Service](https://github.com/fdaei/task_manger)
+| Project | Engineering focus | Stack |
+|---|---|---|
+| [Task Service](https://github.com/fdaei/task_manger) | Layered REST API, cache-aside, metrics, tracing, profiling, tests, and Docker workflows | Go, Gin, PostgreSQL, Redis, OpenTelemetry |
+| [User Service](https://github.com/fdaei/User-Service-Go) | OTP authentication, JWT-protected profiles, migrations, proxy routing, and API documentation | Go, Docker, Traefik, Swagger |
+| [LingoSpeak](https://github.com/fdaei/tutorialing) | Multilingual learning platform and tutor marketplace in a documented monorepo | Next.js, NestJS, PostgreSQL, Redis, MinIO |
+| [Sahra Marketing](https://github.com/fdaei/sahra) | Multilingual content platform with Docker setup and design-to-code traceability | Laravel, Inertia, Vue, TypeScript, Filament |
 
-A Go and Gin REST API for users and task workflows, built with PostgreSQL, optional Redis caching, OpenAPI, Prometheus metrics, OpenTelemetry tracing, profiling, tests, and Docker-based development.
-
-### [User Service](https://github.com/fdaei/User-Service-Go)
-
-A Go service for authentication and user profile operations, including OTP-based flows, JWT-protected endpoints, Docker, Traefik routing, database migrations, and Swagger documentation.
-
-### [LingoSpeak](https://github.com/fdaei/tutorialing)
-
-A multilingual language-learning platform and tutor marketplace. Its monorepo combines Next.js, NestJS, PostgreSQL, Redis, MinIO, Prisma, and Docker.
-
-### [Sahra Marketing](https://github.com/fdaei/sahra)
-
-A multilingual marketing platform built with Laravel, Inertia, Vue, TypeScript, Tailwind, and Filament, with Docker support and documented design-to-code traceability.
-
-## What I care about
+## Engineering principles
 
 ```text
-Clean architecture     APIs that are easy to use
-Useful tests           Observable production systems
-Fast local setup       Documentation that stays practical
+Clear domain boundaries       Observable production behavior
+Useful automated tests        Reproducible local environments
+Readable implementation       Documentation for real users
 ```
 
-## Let's connect
-
-The best way to reach me is through [GitHub](https://github.com/fdaei). Feel free to explore my repositories or open a discussion around a project.
-
----
-
 <div align="center">
-  <sub>Building dependable software, one well-documented service at a time.</sub>
+
+### Interested in backend engineering and dependable distributed systems
+
+[View repositories](https://github.com/fdaei?tab=repositories)
+
 </div>
