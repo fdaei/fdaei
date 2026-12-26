@@ -13,7 +13,7 @@ I build maintainable backend services and full-stack products with an emphasis o
 
 ## What I build
 
-- Backend services in **Go**, **TypeScript/NestJS**, and **Laravel/PHP**
+- Backend services in **Go**, **TypeScript/NestJS**, and **Laravel/PHP** — currently at [Wenex](https://github.com/wenex-org)
 - REST APIs, authentication flows, and service-oriented systems
 - Data-backed applications with PostgreSQL, MySQL, MongoDB, and Redis
 - Reproducible development environments with Docker
@@ -51,7 +51,8 @@ I build maintainable backend services and full-stack products with an emphasis o
 |---|---|---|
 | [Task Service](https://github.com/fdaei/task-manager-service) | Layered REST API, cache-aside, metrics, tracing, profiling, tests, and Docker workflows | Go, Gin, PostgreSQL, Redis, OpenTelemetry |
 | [User Service](https://github.com/fdaei/User-Service-Go) | OTP authentication, JWT-protected profiles, migrations, proxy routing, and API documentation | Go, Docker, Traefik, Swagger |
-| [LingoSpeak](https://github.com/fdaei/tutorialing) | Multilingual learning platform and tutor marketplace in a documented monorepo | Next.js, NestJS, PostgreSQL, Redis, MinIO |
+| [NestJS Core Kit](https://github.com/fdaei/nestjs-core-kit) | Reusable auth, RBAC + policy guards, serialization, error format and typed config as one module (99 tests) | NestJS, TypeScript, Jest |
+| [LingoSpeak](https://lingospeak.org) | Multilingual learning platform and tutor marketplace in a documented monorepo | Next.js, NestJS, PostgreSQL, Redis, MinIO |
 | [Sahra Marketing](https://github.com/fdaei/sahra) | Multilingual content platform with Docker setup and design-to-code traceability | Laravel, Inertia, Vue, TypeScript, Filament |
 
 ## Engineering principles
