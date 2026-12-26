@@ -53,7 +53,7 @@ I build maintainable backend services and full-stack products with an emphasis o
 | [User Service](https://github.com/fdaei/User-Service-Go) | OTP authentication, JWT-protected profiles, migrations, proxy routing, and API documentation | Go, Docker, Traefik, Swagger |
 | [NestJS Core Kit](https://github.com/fdaei/nestjs-core-kit) | Reusable auth, RBAC + policy guards, serialization, error format and typed config as one module (99 tests) | NestJS, TypeScript, Jest |
 | [LingoSpeak](https://lingospeak.org) | Multilingual learning platform and tutor marketplace in a documented monorepo | Next.js, NestJS, PostgreSQL, Redis, MinIO |
-| [Sahra Marketing](https://github.com/fdaei/sahra) | Multilingual content platform with Docker setup and design-to-code traceability | Laravel, Inertia, Vue, TypeScript, Filament |
+| [rankr](https://github.com/gocasters/rankr) | Core member & deputy lead of a team-built Go microservices leaderboard; owns deploy/ops | Go, gRPC, NATS, PostgreSQL, Docker |
 
 ## Engineering principles
 
